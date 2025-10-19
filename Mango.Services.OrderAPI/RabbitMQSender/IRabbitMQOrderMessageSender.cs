@@ -1,0 +1,7 @@
+﻿namespace Mango.Services.OrderAPI.RabbitMQSender
+{
+    public interface IRabbitMQOrderMessageSender
+    {
+        void SendMessage(Object Message, string excangeName);
+    }
+}
